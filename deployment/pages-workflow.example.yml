@@ -1,0 +1,43 @@
+name: Build and refresh public evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['public/**','api/**','scripts/**','test/**','package.json','.github/workflows/pages.yml']
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check access window
+        run: |
+          test "$(date -u +%Y%m%d)" -le 20261231
+      - name: Tests
+        run: npm test
+      - name: Retrieve verified snapshot
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: npm run snapshot
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
