@@ -42,3 +42,7 @@ Submission deadline 15 Dec 2026 23:59 UTC. Independent contest entry, not an off
 ## Evidence-quality update — 8 December
 
 Both frontends now flag non-ASCII pool names for identity verification and reported 24-hour volume of at least $1 million with fewer than 100 reported transactions for source verification. These are deliberately conservative inspection cues, not allegations of fraud, token illegitimacy, or market manipulation. Missing transaction counts do not trigger the second rule. Ten additional deterministic assertions cover both frontends. The public snapshot remains explicitly attributed to the GeckoTerminal public API; authenticated Analyst proof and the final submission remain pending.
+
+## Authenticated Analyst endpoint evidence — 8 December 2026
+
+The existing authorized complimentary Analyst credential was accepted by the official Pro Solana top-pools endpoint at 13:28:45 UTC: HTTP 200, 20 real pool records. See the [sanitized endpoint receipt](evidence/analyst-endpoint-receipt-20261208.json). This was a direct endpoint test, not a verified authenticated application-route run. The public GitHub Pages snapshot remains on its previously documented public data source. No credential is in the repository; the final competition submission is still pending.
