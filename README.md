@@ -22,11 +22,18 @@ Registration acknowledged on 8 Dec 2026 (Madrid time). Complimentary Analyst cre
 
 Submission deadline 15 Dec 2026 23:59 UTC. Independent contest entry, not an official CoinGecko product.
 
+## Public deployment and demo
+
+- [Public application](https://luxedigitalnest.github.io/ldn-solana-liquidity-evidence/) (HTTPS, verified 200; timestamped public GeckoTerminal data)
+- [Genuine 20-second walkthrough and build progress on X](https://x.com/LuxeDigitalNest/status/2130094910955036963)
+- The deployed app was verified in a clean browser: 20 displayed pools; 8 filtered records exported; no-result behavior verified.
+- Final competition entry is pending verification of the authenticated CoinGecko integration. No claim of submission or award.
+
 ## Genuine browser screenshots
 
-![Live overview](evidence/01-live-overview.png)
+![Live overview](evidence/05-public-overview.png)
 
-![Filtered turnover comparison](evidence/02-filtered-turnover.png)
+![Filtered turnover comparison](evidence/06-public-filter.png)
 
 ![Methodology](evidence/03-methodology.png)
 
