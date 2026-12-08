@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);let snapshot=null,visible=[];
 const usd=x=>x===null?'—':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:'compact',maximumFractionDigits:2}).format(x);
 const val=(x,unit='')=>x===null?'—':x.toLocaleString('en-US',{maximumFractionDigits:2})+unit;
-function observations(r){let a=[];if(r.reserveUsd===null||r.volume24hUsd===null)a.push('Missing metrics');if(r.reserveUsd!==null&&r.reserveUsd<10000)a.push('Reserve < $10k');if(r.turnover!==null&&r.turnover>10)a.push('Turnover > 10×');if(r.ageDays!==null&&r.ageDays<1)a.push('Pool < 24h old');return a.length?a.join(' · '):'No rule triggered';}
+function observations(r){const a=[];if(r.reserveUsd===null||r.volume24hUsd===null)a.push('Missing metrics');if(r.reserveUsd!==null&&r.reserveUsd<10000)a.push('Reserve < $10k');if(r.turnover!==null&&r.turnover>10)a.push('Turnover > 10×');if(r.ageDays!==null&&r.ageDays<1)a.push('Pool < 24h old');if(/[^\x20-\x7e]/u.test(r.name))a.push('Non-ASCII name — verify token identity');if(Number.isFinite(r.transactions24h)&&r.transactions24h<100&&Number.isFinite(r.volume24hUsd)&&r.volume24hUsd>=1000000)a.push('High reported volume / few transactions — verify source');return a.length?a.join(' · '):'No rule triggered';}
 function render(){
  if(!snapshot)return;
  const q=$('query').value.toLowerCase(),min=Math.max(0,Number($('min').value)||0),sort=$('sort').value;
