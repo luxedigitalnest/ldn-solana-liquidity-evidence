@@ -18,7 +18,7 @@ Solana pool addresses, DEX relationships, pool reserve, transactions, 24-hour vo
 
 ## Verification
 
-Registration acknowledged on 8 Dec 2026 (Madrid time). Complimentary Analyst credentials received. Separate read-only request to the official Solana pools endpoint returned 20 records at 2026-12-07 23:40:29 UTC. Seven automated tests use deterministic synthetic fixtures. A real Chromium browser test using the public GeckoTerminal endpoint rendered 20 Solana pools, filtered and exported 8 records, verified the no-results state and mobile rendering. For public-data local testing, set LDN_PUBLIC_DATA=1 without a key. The current secure credential-transfer route did not allow direct provisioning, so the public preview uses the explicitly identified public data source until the owner configures the GitHub Actions secret COINGECKO_API_KEY. Analyst key setup is not yet complete.
+Registration acknowledged on 8 Dec 2026 (Madrid time). Complimentary Analyst credentials received. Separate read-only request to the official Solana pools endpoint returned 20 records at 2026-12-07 23:40:29 UTC. Seven automated tests use deterministic synthetic fixtures. A real Chromium browser test using the public GeckoTerminal endpoint rendered 20 Solana pools, filtered and exported 8 records, verified the no-results state and mobile rendering. For public-data local testing, set LDN_PUBLIC_DATA=1 without a key. The current secure credential-transfer route did not allow direct provisioning, so the public preview uses the explicitly identified public data source until the owner configures the GitHub Actions secret COINGECKO_API_KEY. The direct authenticated Analyst endpoint test below passed; local application-route verification and persistent owner-side configuration remain pending.
 
 Submission deadline 15 Dec 2026 23:59 UTC. Independent contest entry, not an official CoinGecko product.
 
@@ -41,7 +41,7 @@ Submission deadline 15 Dec 2026 23:59 UTC. Independent contest entry, not an off
 
 ## Evidence-quality update — 8 December
 
-Both frontends now flag non-ASCII pool names for identity verification and reported 24-hour volume of at least $1 million with fewer than 100 reported transactions for source verification. These are deliberately conservative inspection cues, not allegations of fraud, token illegitimacy, or market manipulation. Missing transaction counts do not trigger the second rule. Ten additional deterministic assertions cover both frontends. The public snapshot remains explicitly attributed to the GeckoTerminal public API; authenticated Analyst proof and the final submission remain pending.
+Both frontends now flag non-ASCII pool names for identity verification and reported 24-hour volume of at least $1 million with fewer than 100 reported transactions for source verification. These are deliberately conservative inspection cues, not allegations of fraud, token illegitimacy, or market manipulation. Missing transaction counts do not trigger the second rule. Ten additional deterministic assertions cover both frontends. The public snapshot remains explicitly attributed to the GeckoTerminal public API; application-route Analyst verification and the final submission remain pending.
 
 ## Authenticated Analyst endpoint evidence — 8 December 2026
 
