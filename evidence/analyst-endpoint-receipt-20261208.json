@@ -1,0 +1,15 @@
+{
+  "source": "CoinGecko Pro API",
+  "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools",
+  "network": "solana",
+  "http_status": 200,
+  "retrieved_utc": "2026-12-08T13:28:45.1087843Z",
+  "records": 20,
+  "sample_ids": [
+    "solana_EDJdCNijPJwEL28mHWQteNDoRC1RfZG1iqB5XezW9bp7",
+    "solana_Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "solana_5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6"
+  ],
+  "auth": "x-cg-pro-api-key accepted",
+  "scope": "Direct authenticated endpoint test on authorized ASUS; not yet application-route proof; no final submission or prize claimed"
+}
