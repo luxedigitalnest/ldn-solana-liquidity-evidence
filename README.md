@@ -38,3 +38,7 @@ Submission deadline 15 Dec 2026 23:59 UTC. Independent contest entry, not an off
 ![Methodology](evidence/03-methodology.png)
 
 ![Mobile view](evidence/04-mobile.png)
+
+## Evidence-quality update — 8 December
+
+Both frontends now flag non-ASCII pool names for identity verification and reported 24-hour volume of at least $1 million with fewer than 100 reported transactions for source verification. These are deliberately conservative inspection cues, not allegations of fraud, token illegitimacy, or market manipulation. Missing transaction counts do not trigger the second rule. Ten additional deterministic assertions cover both frontends. The public snapshot remains explicitly attributed to the GeckoTerminal public API; authenticated Analyst proof and the final submission remain pending.
